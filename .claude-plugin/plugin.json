@@ -1,7 +1,7 @@
 {
   "name": "disk-space-auditor",
   "version": "0.1.0",
-  "description": "Audit shared box disk usage, caches, and build artifacts with safe, reversible cleanup plans.",
+  "description": "Audit local disk usage, caches, and build artifacts with safe, reversible cleanup plans.",
   "author": {
     "name": "Keller AI, Inc."
   },
