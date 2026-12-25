@@ -16,7 +16,7 @@ Agent: Disk: 82 GB used of 100 GB (82 percent). 18 GB available.
 
 Illustrative transcript, not a recorded run. A recorded demo replaces it before the first release.
 
-Audits disk usage on the computer your agent runs on, finds the biggest folders and likely leftovers, and proposes cleanup ranked by risk. Deletes only items you approve one by one. Portable Agent Plugins 1.0 package for Hermes Agent and for OpenAI Codex and the ChatGPT desktop app: one `plugin.json` and 2 skills.
+Audits disk usage on the computer your agent runs on, finds the biggest folders and likely leftovers, and proposes cleanup ranked by risk. Deletes only items you approve one by one. Portable Agent Plugins 1.0 package for Hermes Agent and for OpenAI Codex and the ChatGPT desktop app: a root `plugin.json` and two skills.
 
 ## Install
 
@@ -67,6 +67,12 @@ Tested on 2026-11-26 with Hermes Agent 0.22.0 and Codex 0.166.0: pinned install,
 - No network calls of its own and no telemetry. Reads file names, sizes and dates; it does not open file contents unless needed to classify an item.
 - Model calls are your host's own; the plugin adds none.
 - Skills only: no tools, hooks, MCP servers, scripts, compiled binaries, stored credentials or telemetry.
+
+## Privacy, Support, and Claude Directory
+
+This skills-only plugin complies with Section 1.E of the [Anthropic Software Directory Policy](https://support.claude.com/en/articles/13145358-anthropic-software-directory-policy). It runs locally inside your assistant, makes zero network calls to KellerAI servers, and collects zero conversation or prompt data. Your assistant may save audit preferences in its own memory.
+
+[Support](https://kellerai.io/contact) | [Privacy Policy](https://kellerai.io/privacy)
 
 ## Honest limits
 
