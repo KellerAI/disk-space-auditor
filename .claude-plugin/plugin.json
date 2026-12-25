@@ -1,0 +1,20 @@
+{
+  "name": "disk-space-auditor",
+  "version": "0.1.0",
+  "description": "Audit shared box disk usage, caches, and build artifacts with safe, reversible cleanup plans.",
+  "author": {
+    "name": "Keller AI, Inc."
+  },
+  "homepage": "https://github.com/KellerAI/disk-space-auditor",
+  "repository": "https://github.com/KellerAI/disk-space-auditor",
+  "privacyPolicyUrl": "https://kellerai.io/privacy",
+  "supportUrl": "https://kellerai.io/contact",
+  "license": "Apache-2.0",
+  "keywords": [
+    "disk",
+    "hygiene",
+    "devops",
+    "cleanup",
+    "skills"
+  ]
+}
